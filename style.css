@@ -18,3 +18,51 @@
 .border{
     border: 2px dashed black;
 }
+
+
+header{
+    background-color: lightblue;
+}
+
+
+.navbar{
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.navbar > *{
+    flex-basis: 20%;
+    padding: 10px 0;
+    background-color: goldenrod;
+}
+
+
+.navbar-menu{
+    flex-grow: 1;
+    text-align: center;
+}
+
+
+.navbar-actions{
+    text-align: right;
+}
+
+
+.jumbotron{
+    background-color: darkblue;
+    height: 500px;
+    padding: 60px 0;
+}
+
+
+.jumbotron-content{
+    background-color: violet;
+    width: 50%;
+    height: 100%;
+    margin: 0 auto;
+}
+
+
